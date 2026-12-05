@@ -63,7 +63,7 @@ export default async function ArticlePage({ params }: Props) {
           datePublished: a.date,
           dateModified: a.date,
           author: { "@type": "Organization", name: site.name, url: site.url },
-          publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: absoluteUrl("/icon.svg") } },
+          publisher: { "@type": "Organization", name: site.name, logo: { "@type": "ImageObject", url: absoluteUrl("/brand/astavita-mark.png") } },
           mainEntityOfPage: absoluteUrl(`/journal/${a.slug}`),
         }}
       />

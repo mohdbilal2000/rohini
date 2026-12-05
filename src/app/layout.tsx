@@ -29,7 +29,7 @@ const orgLd = [
     "@type": "Organization",
     name: site.name,
     url: site.url,
-    logo: absoluteUrl("/icon.svg"),
+    logo: absoluteUrl("/brand/astavita-mark.png"),
     email: site.email,
     sameAs: [site.instagram],
   },

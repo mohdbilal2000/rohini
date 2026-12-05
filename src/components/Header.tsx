@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -57,8 +58,9 @@ export default function Header() {
               ))}
             </nav>
           </div>
-          <Link href="/" className="logo" aria-label="Astavita home">
-            Astavita
+          <Link href="/" className="logo" aria-label="Asta Vita home">
+            <Image src="/brand/astavita-mark.png" alt="" width={44} height={44} priority className="logo__mark" />
+            <span>Asta Vita</span>
           </Link>
           <div className="header__actions">
             <nav className="nav" aria-label="More">
@@ -83,7 +85,10 @@ export default function Header() {
         <div className="drawer__scrim" onClick={() => setOpen(false)} />
         <div className="drawer__panel" role="dialog" aria-label="Menu">
           <div className="drawer__head">
-            <span className="logo">Astavita</span>
+            <Link href="/" className="logo" aria-label="Asta Vita home">
+              <Image src="/brand/astavita-mark.png" alt="" width={36} height={36} className="logo__mark" />
+              <span>Asta Vita</span>
+            </Link>
             <button className="icon-btn" aria-label="Close menu" onClick={() => setOpen(false)}>
               <X size={24} strokeWidth={1.25} />
             </button>

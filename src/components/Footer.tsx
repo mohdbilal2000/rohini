@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Instagram, Mail, MapPin } from "lucide-react";
 import { site } from "@/lib/site";
@@ -5,6 +6,10 @@ import { site } from "@/lib/site";
 export default function Footer() {
   return (
     <footer className="footer">
+      <div className="wrap footer__brand">
+        <Image src="/brand/astavita-mark.png" alt="Asta Vita" width={72} height={72} />
+        <p className="footer__tag">Enduring elegance</p>
+      </div>
       <div className="wrap footer__grid">
         <div>
           <h2 className="footer__title">Contact us</h2>
